@@ -208,6 +208,702 @@ export const testimonialsData = [
 
 export const blogPosts = [
   {
+    slug: "what-not-to-do-after-acl-surgery",
+    title: "What Not to Do After ACL Surgery: Key Restrictions for a Safe Recovery",
+    excerpt: "The surgery is done, the knee is wrapped, and your first question is simple: what can I safely do now, and what should I avoid? Knowing what not to do after ACL surgery matters as much as what you do. In the first weeks, avoid twisting or pivoting on the knee, resting with a pillow under it, ignoring swelling, changing brace or crutch instructions on your own, skipping physiotherapy, driving too early, and returning to sport before you pass strength tests.",
+    date: "Dec 07, 2026",
+    category: "Sports Medicine",
+    image: "https://images.unsplash.com/photo-1606166325683-e6deb697d301?w=1200&h=630&fit=crop&q=80&auto=format",
+    content: `
+      <p>The surgery is done, the knee is wrapped, and your first question is simple: what can I safely do now, and what should I avoid? Knowing what not to do after ACL surgery matters as much as what you do. In the first weeks, avoid twisting or pivoting on the knee, resting with a pillow under it, ignoring swelling, changing your brace or crutch instructions on your own, skipping physiotherapy, driving too early, and returning to sport before you pass strength tests.</p>
+      <p>This guide explains each restriction, why it exists, and when activities like walking, driving, running, gym training and sport are usually resumed. Your own surgeon's protocol always comes first, because restrictions depend on your graft, any meniscus or cartilage work done, and what was found during surgery.</p>
+
+      <h2>What Happens During ACL Reconstruction?</h2>
+      <p><a href="/acl-reconstruction-bangalore">ACL reconstruction</a> is keyhole (arthroscopic) surgery that replaces a torn anterior cruciate ligament with a tendon graft. The surgeon drills small tunnels in the thigh bone (femur) and shin bone (tibia), passes the graft through them, and fixes it in place with screws or buttons.</p>
+      <p>Common graft options include:</p>
+      <ul>
+        <li>Hamstring tendon graft taken from the back of your thigh</li>
+        <li>Patellar tendon graft (bone-patellar tendon-bone) from the front of the knee</li>
+        <li>Quadriceps tendon graft from above the kneecap</li>
+        <li>Allograft, which is donor tissue, used in selected cases</li>
+      </ul>
+      <p>After surgery, the graft goes through a slow remodelling process called ligamentisation, where it gradually adapts to behave like a ligament. During this time the graft and its fixation are at their most vulnerable, and that is the main reason ACL surgery restrictions exist.</p>
+
+      <h2>Why Do ACL Surgery Restrictions Matter?</h2>
+      <p>ACL surgery restrictions protect three things: the healing graft, the fixation points in the bone, and any repaired meniscus or cartilage. They also prevent the two most common setbacks, stiffness and early reinjury.</p>
+      <p>Restrictions are not the same for everyone. They change according to:</p>
+      <ul>
+        <li>The graft type and fixation method used</li>
+        <li>Whether a meniscus repair or cartilage procedure was done at the same time</li>
+        <li>Your surgical findings and bone quality</li>
+        <li>Your age, fitness, and the sport you want to return to</li>
+        <li>Your treating surgeon's rehabilitation protocol</li>
+      </ul>
+      <p>For example, a patient with an isolated ACL reconstruction may be encouraged to walk with full weight early, while a patient who also had a meniscus repair may need crutches and a brace with limited bending for several weeks.</p>
+
+      <h2>What Not to Do After ACL Surgery in the First Two Weeks</h2>
+      <p>The first two weeks focus on controlling swelling, regaining full knee straightening, and waking up the quadriceps (thigh) muscle. These are the key things to avoid.</p>
+      <h3>Do not put a pillow under your knee</h3>
+      <p>Resting with a pillow or rolled towel under the knee feels comfortable, but it trains the knee to stay slightly bent. Research describes loss of extension as one of the most common complications after ACL reconstruction. Instead, support your heel or calf so the knee can rest fully straight.</p>
+      <h3>Do not ignore swelling and pain</h3>
+      <p>Swelling makes it harder to activate the quadriceps and to straighten the knee. Avoid long periods standing or walking in the early days. Use the following routine unless told otherwise:</p>
+      <ul>
+        <li>Elevate the leg above heart level when resting</li>
+        <li>Use ice or a cold pack as advised, with a cloth between ice and skin</li>
+        <li>Use compression bandaging as instructed</li>
+        <li>Keep doing ankle pumps to help circulation</li>
+      </ul>
+      <h3>Do not change weight-bearing, crutch or brace instructions on your own</h3>
+      <p>Some protocols allow walking with full weight soon after an isolated ACL reconstruction; others restrict weight if a meniscus was repaired. Do not stop using crutches or unlock your brace because the knee "feels fine". Common crutch mistakes include leaning on the crutch through the armpit, taking big strides, and limping without crutches before your walking pattern is normal.</p>
+      <h3>Do not let the wound get wet or apply creams</h3>
+      <p>Keep the dressing clean and dry until your team says you can shower normally. Do not apply ointments, home remedies or turmeric pastes to the incisions unless your doctor advises them.</p>
+
+      <h2>Movements and Exercises That Stress the Healing Graft</h2>
+      <p>Some movements place high stress on the ACL graft in early recovery. These activities to avoid after ACL surgery apply until your physiotherapist progresses you.</p>
+      <ul>
+        <li>Twisting or pivoting on the planted foot, such as turning quickly in the kitchen</li>
+        <li>Jumping, hopping and landing</li>
+        <li>Sudden direction changes and stopping suddenly</li>
+        <li>Heavy, open-chain leg extension machines early in rehab, which can strain the graft if started too soon</li>
+        <li>Deep squats or kneeling, especially after meniscus repair</li>
+        <li>Sitting cross-legged or on the floor in the early phase, a common habit in Indian homes</li>
+        <li>Using squat-style toilets before you have the bend and strength to do so safely; a commode chair or raised seat helps early on</li>
+      </ul>
+      <p>Twisting, pivoting and jumping are restricted because they create rotational and shearing forces, which are exactly the forces the ACL is designed to control. A graft that is still remodelling cannot yet handle them reliably.</p>
+
+      <h2>Common Mistakes to Avoid After ACL Reconstruction</h2>
+      <p>Many setbacks come from habits, not accidents. These are the mistakes to avoid after ACL reconstruction that we see most often in practice:</p>
+      <ol>
+        <li>Skipping physiotherapy sessions or home exercises. Rehabilitation is where most of the recovery happens. Missed weeks mean weaker quadriceps and a stiffer knee.</li>
+        <li>Doing too much on a good day. A long market trip or a wedding on day 10 can cause a swelling flare that sets you back a week.</li>
+        <li>Comparing yourself with others. A friend's timeline may reflect a different graft, procedure or sport.</li>
+        <li>Riding a two-wheeler too early. Balancing a scooter or motorcycle demands sudden weight shifts and quick foot placement. Wait for clearance.</li>
+        <li>Stopping the brace or crutches early without advice.</li>
+        <li>Returning to the gym or sport by date alone rather than by strength and function tests.</li>
+      </ol>
+
+      <h2>Sleeping and Everyday Movement Precautions</h2>
+      <p><strong>Sleeping:</strong> Sleep on your back with the leg straight and the heel supported, or as your physiotherapist advises. If you have a hinged brace, ask whether it should be locked straight at night.</p>
+      <p><strong>Stairs:</strong> Use the rule "up with the good, down with the bad". Step up with the non-operated leg first and step down with the operated leg first, holding a rail.</p>
+      <p><strong>Getting in and out of a car or auto-rickshaw:</strong> Sit first, then swing both legs in together while keeping the operated knee supported.</p>
+      <p><strong>Bathroom:</strong> Use a non-slip mat, a shower chair if needed, and avoid wet floors.</p>
+
+      <h2>Medication and Pain-Management Precautions</h2>
+      <p>Take only the medicines prescribed for you, at the times prescribed. Do not add extra painkillers, anti-inflammatories or ayurvedic or herbal products without checking with your doctor, because some can interact with other medicines or affect bleeding. If you were prescribed blood-thinning injections or tablets to reduce clot risk, do not stop them early. Strong pain medicines can cause drowsiness, so do not drive or operate machinery while taking them.</p>
+
+      <h2>ACL Reconstruction Recovery Timeline and Rehabilitation Phases</h2>
+      <p>Every surgeon's protocol differs, but most ACL rehabilitation guidelines follow a similar progression. The timings below are typical ranges, not targets.</p>
+      <ol>
+        <li><strong>Phase 1 (0 to 2 weeks):</strong> Control swelling, regain full straightening, activate the quadriceps, walk safely with supports.</li>
+        <li><strong>Phase 2 (2 to 6 weeks):</strong> Improve bending, normalise walking, begin gentle closed-chain strengthening such as mini squats and stationary cycling when allowed.</li>
+        <li><strong>Phase 3 (6 weeks to 3 months):</strong> Progress strength, balance and single-leg control.</li>
+        <li><strong>Phase 4 (around 3 to 6 months):</strong> Begin straight-line running and early agility work once strength and swelling criteria are met.</li>
+        <li><strong>Phase 5 (6 months onwards):</strong> Sport-specific drills, jumping and cutting progressions, then return-to-sport testing.</li>
+      </ol>
+      <p>Mayo Clinic notes that full rehabilitation may last nine months to a year after surgery. A concurrent meniscus repair usually adds early limits and can extend the timeline.</p>
+
+      <h2>Activities to Avoid After ACL Surgery and When They May Be Resumed</h2>
+      <p>The table below gives typical ranges only. Your surgeon may advise earlier or later return based on your graft, meniscus repair, and progress.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Activity</th>
+            <th>Why it is restricted early</th>
+            <th>When it may be resumed (typical range)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Walking without crutches</td><td>Risk of limping, falls and swelling</td><td>Often 1 to 6 weeks; longer after meniscus repair</td></tr>
+          <tr><td>Driving (automatic car)</td><td>Braking reaction may be slow; pain medicines cause drowsiness</td><td>Often 2 to 3 weeks after left-knee surgery, 4 to 6 weeks after right-knee surgery, once off strong pain medicine</td></tr>
+          <tr><td>Riding a two-wheeler</td><td>Needs sudden weight shifts and foot placement</td><td>Only after surgeon clearance, usually later than car driving</td></tr>
+          <tr><td>Desk work</td><td>Prolonged sitting can increase swelling</td><td>Often 1 to 2 weeks, with leg elevation breaks</td></tr>
+          <tr><td>Stationary cycling</td><td>Too much bend too early</td><td>When enough bending is regained, often 2 to 4 weeks</td></tr>
+          <tr><td>Deep squatting, kneeling, floor sitting</td><td>Stress on graft and any meniscus repair</td><td>Usually several months; guided by your protocol</td></tr>
+          <tr><td>Straight-line jogging</td><td>Impact loading before strength recovers</td><td>Often around 3 to 4 months, after meeting strength criteria</td></tr>
+          <tr><td>Heavy gym leg training</td><td>Graft and fixation stress</td><td>Gradual return from about 3 months under guidance</td></tr>
+          <tr><td>Pivoting sports (football, cricket, badminton, kabaddi)</td><td>High rotational force on the graft</td><td>Usually not before 9 months, and only after passing return-to-sport tests</td></tr>
+        </tbody>
+      </table>
+
+      <h2>When Can You Return to Sports or the Gym?</h2>
+      <p>Returning to sport too early is the biggest risk after ACL reconstruction, and it sits at the top of any list of what not to do after ACL surgery. In the Delaware-Oslo ACL cohort study published in the British Journal of Sports Medicine, the reinjury rate fell by 51% for each month return to sport was delayed, up to 9 months after surgery. Patients who returned before passing return-to-sport criteria had far more reinjuries than those who passed (38.2% versus 5.6%).</p>
+      <p>This is why most specialists now use both time and testing. Before returning to pivoting sport, you would typically need:</p>
+      <ul>
+        <li>Full knee range of motion and no persistent swelling</li>
+        <li>Quadriceps and hamstring strength close to the other leg</li>
+        <li>Good results on hop tests and movement-quality assessments</li>
+        <li>Confidence and psychological readiness</li>
+        <li>A gradual return through training before full competition</li>
+      </ul>
+
+      <h2>Warning Signs After ACL Surgery That Need Immediate Medical Attention</h2>
+      <p>Contact your surgeon or go to the nearest emergency department urgently if you notice:</p>
+      <ul>
+        <li>Fever above 38 degrees C, chills, or feeling unwell</li>
+        <li>Increasing redness, heat, or pus-like or foul-smelling discharge from the wound</li>
+        <li>Pain, swelling or tenderness in the calf, which can signal a blood clot</li>
+        <li>Sudden chest pain or breathlessness; call emergency services on 112 immediately</li>
+        <li>Numbness, tingling, or a cold or pale foot</li>
+        <li>Sudden severe pain, a pop, or the knee giving way</li>
+        <li>Swelling that keeps increasing despite rest, ice and elevation</li>
+      </ul>
+      <p>For a fuller explanation of what is and is not normal, see our guide to the <a href="/blog/bad-signs-after-acl-surgery">warning signs after ACL surgery</a>.</p>
+
+      <h2>When to See an Orthopaedic Specialist</h2>
+      <p>Book a review if your knee still cannot straighten fully by the time your physiotherapist expects, if bending is not improving, if the knee feels unstable during daily activities, or if swelling returns every time you increase activity. These can signal stiffness, a meniscus problem, or graft issues that are easier to manage when caught early.</p>
+
+      <h2>Conclusion</h2>
+      <p>Knowing what not to do after ACL surgery protects your graft and keeps your recovery on track. Avoid pivoting, jumping and sudden direction changes early, keep the knee straight at rest, control swelling, follow your brace and weight-bearing plan, and let strength tests, not the calendar alone, decide your return to sport. Every recovery is different, so your surgeon's protocol should guide each step.</p>
+      <p>If you are recovering from ACL reconstruction or planning surgery and want a personalised rehabilitation plan, explore our <a href="/services/acl-care">ACL care service</a> or <a href="/contact">book a consultation with Dr. Nitin N Sunku</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can I bend my knee after ACL surgery?</strong><br/>Yes, gentle bending usually starts within the first days, guided by your physiotherapist. Early goals are full straightening first and steady gains in bending. If a meniscus repair was done, your surgeon may limit bending, often to around 90 degrees for several weeks. Do not force deep bends or squat until you are cleared.</p>
+      <p><strong>How do I know if I damaged my ACL graft?</strong><br/>Possible signs include a pop at the time of a twist or fall, sudden swelling within hours, and the knee feeling loose or giving way. Pain alone does not always mean graft damage. Stop activity, use ice and elevation, and contact your surgeon promptly for an examination and, if needed, an MRI scan.</p>
+      <p><strong>Can I sleep without my brace after ACL surgery?</strong><br/>It depends on your protocol. Some surgeons ask patients to wear a brace locked straight at night for the first weeks to protect extension and the repair, while others do not use a brace at all. Follow your discharge instructions, and ask before removing it, especially if you also had a meniscus repair.</p>
+      <p><strong>When can I climb stairs after ACL surgery?</strong><br/>Most patients manage stairs within days using a rail and crutches, leading with the good leg going up and the operated leg going down. Climbing stairs normally, one foot per step, usually returns once strength and bending improve over several weeks. Your physiotherapist will tell you when you are ready.</p>
+      <p><strong>Is it normal for my knee to swell months after ACL surgery?</strong><br/>Mild swelling after a hard rehab session can happen for months. It should settle within a day or two with rest and ice. Swelling that appears suddenly, keeps building, or comes with locking, instability or fever is not typical, and you should have it checked by your orthopaedic surgeon.</p>
+      <p><strong>Can I sit on the floor or use an Indian-style toilet after ACL surgery?</strong><br/>Not in the early weeks. Floor sitting and squatting toilets need deep knee bending, which can stress the graft and any meniscus repair. Use a chair, raised seat or commode in the early phase. Your surgeon will guide when deep bending is safe, which is often several months after surgery.</p>
+      <p><strong>How long after ACL surgery can I return to office work?</strong><br/>Many people with desk jobs return within about one to two weeks, once pain is controlled and they can travel safely. Plan to elevate the leg and take regular breaks. Jobs involving long standing, lifting, climbing or field work usually need a longer break, depending on your progress and your surgeon's advice.</p>
+
+      <p><em>This article is for general educational purposes and does not replace an in-person orthopaedic evaluation. References: ACL injuries overview (AAOS OrthoInfo); Grindem H, et al., "Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study," British Journal of Sports Medicine, 2016.</em></p>
+    `,
+  },
+  {
+    slug: "meniscus-tear-physical-therapy-protocol",
+    title: "Meniscus Tear Physical Therapy Protocol: A Phase-by-Phase Recovery Guide",
+    excerpt: "You have been told you have a meniscus tear, and the next words you hear are \"physiotherapy will be important\". But what does that actually involve? A meniscus tear physical therapy protocol is a staged plan that first calms pain and swelling, then restores knee movement, rebuilds strength and balance, and finally prepares you for running and sport.",
+    date: "Dec 07, 2026",
+    category: "Meniscal Care",
+    image: "https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?w=1200&h=630&fit=crop&q=80&auto=format",
+    content: `
+      <p>You have been told you have a meniscus tear, and the next words you hear are "physiotherapy will be important". But what does that actually involve? A meniscus tear physical therapy protocol is a staged plan that first calms pain and swelling, then restores knee movement, rebuilds strength and balance, and finally prepares you for running and sport. The rules at each stage depend on whether your tear is treated without surgery, repaired with stitches, or trimmed (partial meniscectomy).</p>
+      <p>This guide explains each pathway, the exercises commonly used, what to avoid, and typical timelines, so you can work with your physiotherapist and surgeon with clear expectations.</p>
+
+      <h2>What Is a Meniscus Tear and How Does It Affect the Knee?</h2>
+      <p>The meniscus is a C-shaped cushion of tough, rubbery cartilage between the thigh bone (femur) and shin bone (tibia). Each knee has two: the medial meniscus on the inner side and the lateral meniscus on the outer side. They absorb shock, spread load across the joint and help keep the knee stable.</p>
+      <p>When the meniscus tears, you may notice:</p>
+      <ul>
+        <li>Pain along the inner or outer joint line</li>
+        <li>Swelling and stiffness that build over 24 to 48 hours</li>
+        <li>Catching, clicking or locking of the knee</li>
+        <li>A feeling that the knee might give way</li>
+        <li>Difficulty fully bending or straightening the knee</li>
+      </ul>
+      <p>Younger people usually tear the meniscus during a twisting injury in sport, sometimes together with an ACL tear. In people over about 40, tears are often degenerative, meaning the tissue has weakened with age and tears with everyday movements such as squatting or getting up from the floor.</p>
+
+      <h2>Types and Locations of Meniscus Tears</h2>
+      <p>Tear type and location strongly affect whether a tear can heal and how rehabilitation progresses.</p>
+      <ul>
+        <li><strong>Location by blood supply:</strong> Only the outer third (the "red zone") has a good blood supply. Tears here have a better chance of healing, with or without repair. The inner "white zone" heals poorly.</li>
+        <li><strong>Vertical or longitudinal tears</strong> run along the meniscus and are often repairable.</li>
+        <li><strong>Bucket-handle tears</strong> are large vertical tears where a fragment flips into the joint and can lock the knee. See our dedicated guide to the <a href="/blog/bucket-handle-meniscus-tear">bucket-handle meniscus tear</a>.</li>
+        <li><strong>Radial tears</strong> run from the inner edge outward and can disrupt the meniscus's load-bearing function.</li>
+        <li><strong>Root tears</strong> occur where the meniscus attaches to the bone and can behave like losing the meniscus entirely.</li>
+        <li><strong>Horizontal, flap and complex tears</strong> are common in degenerative knees.</li>
+      </ul>
+
+      <h2>When Is Physiotherapy Recommended for a Meniscus Tear?</h2>
+      <p>Physiotherapy is recommended for almost every meniscus injury: as the main treatment for many stable and degenerative tears, and as essential rehabilitation after any meniscus surgery. Meniscus tear physiotherapy aims to reduce pain, restore movement, strengthen the muscles that protect the knee, and improve balance and control.</p>
+      <h3>Conservative Treatment Versus Post-Surgical Rehabilitation</h3>
+      <p>Conservative (non-operative) rehabilitation is often the first choice for small stable tears, red-zone tears and degenerative tears without a mechanical block. In a randomised trial of 140 middle-aged adults with degenerative medial meniscus tears, published in the BMJ in 2016, a 12-week supervised exercise programme gave no clinically relevant difference in knee outcomes from partial meniscectomy at two years, and improved thigh strength more at three months. Our guides on whether a <a href="/blog/can-a-meniscus-tear-heal-without-surgery">meniscus tear can heal without surgery</a> and whether <a href="/blog/can-a-meniscus-tear-heal-with-physiotherapy-alone">physiotherapy alone is enough</a> cover this in more depth.</p>
+      <p>Post-surgical rehabilitation follows arthroscopic surgery and is shaped by what the surgeon did. Surgery is more likely to be advised for a locked knee, a displaced bucket-handle tear, a repairable tear in a young active person, root tears, or symptoms that persist despite good-quality rehabilitation. You can read about the procedure on our <a href="/knee-arthroscopy-bangalore">knee arthroscopy</a> page.</p>
+
+      <h2>Meniscus Repair Versus Partial Meniscectomy Rehabilitation</h2>
+      <p>This is the single most important difference in any meniscus repair rehabilitation protocol.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Factor</th>
+            <th>Partial meniscectomy (torn part trimmed)</th>
+            <th>Meniscus repair (torn edges stitched)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Goal of early rehab</td><td>Settle swelling and restore normal movement quickly</td><td>Protect the repair while the tissue heals</td></tr>
+          <tr><td>Weight-bearing</td><td>Usually full weight as tolerated from early on</td><td>Often limited or protected, commonly for 4 to 6 weeks depending on tear type</td></tr>
+          <tr><td>Knee bending</td><td>Full movement as comfort allows</td><td>Often limited, commonly to about 90 degrees for several weeks</td></tr>
+          <tr><td>Brace</td><td>Usually not needed</td><td>Often used in the early weeks</td></tr>
+          <tr><td>Squatting</td><td>Gradual return as strength allows</td><td>Loaded deep squats usually avoided for around 3 to 4 months</td></tr>
+          <tr><td>Progression</td><td>Mainly milestone-based</td><td>Both time-based healing and milestones</td></tr>
+          <tr><td>Typical return to sport</td><td>Often within weeks to a few months</td><td>Commonly 4 to 6 months, longer for complex or root repairs</td></tr>
+        </tbody>
+      </table>
+      <p>According to AAOS, rehabilitation after a meniscus repair takes about three months, while a meniscectomy needs less time to heal. The 2024 ESSKA-AOSSM-AASPT international consensus notes that radial, root, horizontal and complex repairs usually need longer restriction and rehabilitation than simple vertical tears.</p>
+
+      <h2>The Phased Meniscus Tear Physical Therapy Protocol</h2>
+      <p>The table below summarises a typical phased approach. Exercise choices, angles and timings are adjusted by your physiotherapist according to your pathway.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Rehabilitation phase</th>
+            <th>Main objectives</th>
+            <th>Commonly prescribed exercises</th>
+            <th>Weight-bearing and movement</th>
+            <th>Progression criteria</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Phase 1 - Protection (0 to 2 weeks; up to 6 weeks after repair)</td><td>Reduce pain and swelling, regain full straightening, activate quadriceps</td><td>Quad sets, straight leg raises, ankle pumps, heel slides within allowed range, patellar mobilisation, ice and elevation</td><td>Meniscectomy: full weight as tolerated. Repair: protected weight-bearing, brace and bending limits (often about 90 degrees)</td><td>Minimal swelling, full knee straightening, straight leg raise without the knee bending</td></tr>
+          <tr><td>Phase 2 - Restoring movement (about 2 to 6 weeks after meniscectomy; 6 to 12 weeks after repair)</td><td>Normal walking, full range of motion, early strength</td><td>Stationary cycling, shallow mini squats, step-ups, bridges, light hamstring curls, calf raises, single-leg balance</td><td>Crutches and brace weaned as allowed; no deep loaded bending after repair</td><td>Normal gait without a limp, near-full bending, no swelling after exercise</td></tr>
+          <tr><td>Phase 3 - Strength and stability (about 6 to 12 weeks after meniscectomy; 3 to 4 months after repair)</td><td>Build strength, balance and control</td><td>Leg press and squats with gradually deeper range, lunges, lateral band walks, balance board, hip and core work</td><td>Squat depth increased gradually; still no twisting on a bent loaded knee</td><td>Strength approaching the other leg, good single-leg control, pain-free daily activities</td></tr>
+          <tr><td>Phase 4 - Functional and sport (from about 3 months after meniscectomy; 4 to 6 months or more after repair)</td><td>Running, agility and sport-specific training</td><td>Straight-line jogging, then agility drills, jump and landing training, change-of-direction and sport drills</td><td>Impact and pivoting added step by step</td><td>Strength and hop tests close to the uninjured side, no swelling after loading, confidence in the knee</td></tr>
+        </tbody>
+      </table>
+      <h3>Phase 1: Pain and swelling management</h3>
+      <p>The first priority is calming the knee. Swelling switches off the quadriceps muscle, so controlling it makes every later exercise work better. Ice, elevation, compression and gentle movement are the main tools. Avoid long periods standing or walking in the first days.</p>
+      <h3>Restoring knee extension and flexion</h3>
+      <p>Full knee straightening (extension) is the most important early movement goal. Lying with the heel propped on a rolled towel lets gravity help the knee straighten. Heel slides and seated knee bends restore bending (flexion). After a repair, your physiotherapist will keep bending within the allowed range, often up to 90 degrees in the first weeks.</p>
+      <h3>Quadriceps activation and early strengthening</h3>
+      <p>Meniscus strengthening exercises begin with simple muscle activation. Quad sets (tightening the thigh with the leg straight) and straight leg raises rebuild control. Hip and core work starts early because strong hips help control knee alignment.</p>
+      <h3>Weight-bearing progression and walking precautions</h3>
+      <p>After a partial meniscectomy, most people can walk with full weight as tolerated, sometimes with crutches for a few days until the limp settles. After a repair, follow your weight-bearing instructions exactly; putting full weight through a freshly repaired meniscus, especially a root or radial repair, can stress the stitches.</p>
+      <h3>Intermediate phase: balance, stability and strengthening</h3>
+      <p>Once walking is normal, the focus shifts to building strength and proprioception, your knee's sense of position. Single-leg balance, step-downs and controlled lunges train the knee to stay aligned under load. Squat depth increases gradually.</p>
+      <h3>Advanced phase: functional and sports-specific training</h3>
+      <p>Running, jumping and cutting return only after strength, swelling and movement criteria are met. Sport-specific drills for football, cricket, badminton or kabaddi are added progressively.</p>
+
+      <h2>Exercises to Avoid During Early Meniscus Recovery</h2>
+      <p>The following are commonly restricted early, particularly after a repair:</p>
+      <ul>
+        <li>Deep squats, especially with weight, and sitting cross-legged or on the floor</li>
+        <li>Kneeling, including prayer positions and floor-level household work</li>
+        <li>Twisting or pivoting on a bent, weight-bearing knee</li>
+        <li>Jumping, hopping and running before you meet the criteria</li>
+        <li>Deep loaded lunges and full-range leg presses early on</li>
+        <li>Indian-style squatting toilets in the early weeks; a raised seat or commode is safer</li>
+      </ul>
+      <p>Deep knee flexion, loaded squats and twisting restrictions depend on the type of tear and the surgery. A posterior horn or root repair may need stricter deep-flexion limits than a small trimmed flap tear.</p>
+
+      <h2>Meniscus Tear Recovery Timeline and Milestones</h2>
+      <p>Recovery varies with age, tear type, procedure, overall knee health and how consistently you follow your rehabilitation. For a fuller breakdown, see our guide to <a href="/blog/meniscus-tear-surgery-recovery-time">meniscus tear surgery recovery time</a>.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Milestone</th>
+            <th>Non-operative care</th>
+            <th>Partial meniscectomy</th>
+            <th>Meniscus repair</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Walking normally</td><td>Often days to a few weeks</td><td>Often within 1 to 2 weeks</td><td>Often 4 to 8 weeks</td></tr>
+          <tr><td>Desk-based work</td><td>Usually soon, if pain allows</td><td>Often within about 1 week</td><td>Often 1 to 2 weeks with limited walking</td></tr>
+          <tr><td>Physically demanding work</td><td>Gradually over weeks</td><td>Often 4 to 6 weeks</td><td>Often 3 to 4 months</td></tr>
+          <tr><td>Running</td><td>When pain-free with good strength</td><td>Often 6 to 12 weeks</td><td>Often around 3 to 4 months</td></tr>
+          <tr><td>Pivoting sport</td><td>Guided by symptoms and strength tests</td><td>Often 2 to 4 months</td><td>Commonly 4 to 6 months or longer</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Signs That Rehabilitation Is Not Progressing as Expected</h2>
+      <p>Tell your physiotherapist or surgeon if you notice:</p>
+      <ul>
+        <li>The knee still cannot fully straighten after the first few weeks</li>
+        <li>Swelling that returns after every session or keeps increasing</li>
+        <li>Locking, catching or a block to movement</li>
+        <li>Pain that is getting worse rather than better</li>
+        <li>The knee giving way during normal walking</li>
+      </ul>
+
+      <h2>When to Consult an Orthopaedic Specialist</h2>
+      <p>See an orthopaedic specialist promptly if your knee is locked and cannot straighten, if you cannot bear weight, or if you have fever, redness or wound discharge after surgery. Calf pain or swelling, or sudden breathlessness, needs urgent emergency care. A review is also worthwhile if symptoms have not improved after six to twelve weeks of good-quality rehabilitation, as imaging or a change in plan may be needed.</p>
+
+      <h2>Conclusion</h2>
+      <p>A good meniscus tear physical therapy protocol is never one-size-fits-all. Non-operative treatment, partial meniscectomy and meniscus repair each follow different weight-bearing, bending and squatting rules, and progression should depend on milestones as well as time. With the right diagnosis and a structured, individualised plan, most people with meniscus injuries regain good knee function.</p>
+      <p>If you have a meniscus tear and want to understand which pathway suits your knee, explore our <a href="/services/meniscal-care">meniscal care service</a> or <a href="/contact">book a knee assessment with Dr. Nitin N Sunku</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can a meniscus tear heal with physiotherapy alone?</strong><br/>Some can. Small tears in the outer, blood-supplied red zone may heal, and many degenerative tears become much less painful with exercise therapy even if the tear remains visible on MRI. Physiotherapy cannot reattach a large displaced fragment or unlock a knee, which usually needs arthroscopic surgery. Your specialist can advise which applies to you.</p>
+      <p><strong>How many weeks of physiotherapy are needed for a meniscus tear?</strong><br/>It depends on the pathway. Many non-operative and degenerative tears follow a structured 6 to 12 week programme. Partial meniscectomy rehabilitation often lasts 4 to 8 weeks. After a meniscus repair, rehabilitation commonly continues for 3 to 6 months, and complex or root repairs may need longer, supervised progression.</p>
+      <p><strong>Is cycling good for a meniscus tear?</strong><br/>Stationary cycling is often one of the first strengthening and mobility exercises allowed, because it moves the knee with low impact. After a meniscus repair, cycling is usually introduced only once you have enough safe bending, often after the first few weeks. Start with low resistance and a seat high enough to avoid deep bending.</p>
+      <p><strong>When can I squat after meniscus repair surgery?</strong><br/>Shallow, unloaded mini squats are often introduced in the early weeks within the allowed range. Many protocols progress squat depth gradually over three to four months, and loaded deep squats are usually avoided until about four months after repair. Root and radial repairs may have stricter limits, so follow your surgeon's instructions.</p>
+      <p><strong>Can I walk with a torn meniscus?</strong><br/>Many people can walk with a meniscus tear, especially a small or degenerative one, though there may be pain, swelling or catching. If the knee locks, gives way, or you cannot put weight on it, stop walking on it and get an orthopaedic assessment, since a displaced fragment may need treatment.</p>
+      <p><strong>Should I use a knee brace for a meniscus tear?</strong><br/>A brace is not usually needed for non-operative treatment or after a partial meniscectomy. After a meniscus repair, many surgeons use a hinged brace for the first few weeks to limit bending and protect the stitches. Wear it as instructed and ask before removing it or unlocking it.</p>
+      <p><strong>Are home exercises enough after meniscus surgery?</strong><br/>After a simple partial meniscectomy, some patients recover well with a home programme taught by a physiotherapist. After a repair, supervised physiotherapy is usually recommended because progression must balance healing time with strength and movement milestones. Regular reviews also help detect stiffness or swelling problems early.</p>
+
+      <p><em>This article is for general educational purposes and does not replace an in-person orthopaedic evaluation. References: Meniscus Tears (AAOS OrthoInfo); Kise NJ, et al., "Exercise therapy versus arthroscopic partial meniscectomy for degenerative meniscal tear in middle aged patients," BMJ, 2016; Post-surgery meniscus rehabilitation: 2024 ESSKA-AOSSM-AASPT consensus.</em></p>
+    `,
+  },
+  {
+    slug: "revision-knee-replacement-surgery",
+    title: "Revision Knee Replacement Surgery: A Complete Patient Guide",
+    excerpt: "Most knee replacements work well for many years. But if your replaced knee has become painful, swollen, stiff or wobbly, you may be wondering whether something has gone wrong and whether you need another operation. Revision knee replacement surgery removes some or all components of an existing knee replacement and replaces them with new ones, usually because of infection, loosening, instability, stiffness, wear or a fracture around the implant.",
+    date: "Dec 07, 2026",
+    category: "Joint Replacement",
+    image: "https://images.unsplash.com/photo-1581595219315-a187dd40c322?w=1200&h=630&fit=crop&q=80&auto=format",
+    content: `
+      <p>Most knee replacements work well for many years. But if your replaced knee has become painful, swollen, stiff or wobbly, you may be wondering whether something has gone wrong and whether you need another operation. Revision knee replacement surgery is an operation to remove some or all components of an existing knee replacement and replace them with new ones, usually because of infection, loosening, instability, stiffness, wear or a fracture around the implant.</p>
+      <p>This guide explains why knee replacements fail, how the problem is diagnosed, how revision differs from the first operation, what the surgery involves, the risks, and what recovery realistically looks like.</p>
+
+      <h2>What Is Revision Knee Replacement Surgery?</h2>
+      <p>Revision knee replacement surgery, also called revision total knee arthroplasty, is a second (or later) operation on a knee that has already been replaced. A <a href="/services/knee-replacement">primary knee replacement</a> resurfaces the ends of the thigh bone (femur), shin bone (tibia) and often the back of the kneecap (patella) with metal and plastic components.</p>
+      <p>Revision may involve:</p>
+      <ul>
+        <li><strong>Partial revision:</strong> replacing one component, such as the plastic insert or a single loose part</li>
+        <li><strong>Full revision:</strong> removing and replacing all components</li>
+        <li><strong>Staged revision:</strong> removing the implant, treating infection, and re-implanting later</li>
+      </ul>
+
+      <h2>How Is Revision Different from Primary Knee Replacement?</h2>
+      <p>The goal is the same, to relieve pain and restore function, but revision is generally a longer and more demanding operation.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Factor</th>
+            <th>Primary knee replacement</th>
+            <th>Revision knee replacement</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Starting point</td><td>Arthritic but untouched joint</td><td>Previously operated knee with an implant in place</td></tr>
+          <tr><td>Bone stock</td><td>Usually good</td><td>Often reduced by loosening, wear, infection or implant removal</td></tr>
+          <tr><td>Soft tissues</td><td>Normal planes</td><td>Scar tissue, sometimes weakened ligaments</td></tr>
+          <tr><td>Implants</td><td>Standard components</td><td>Often stemmed components, augments, cones or sleeves, sometimes constrained or hinged designs</td></tr>
+          <tr><td>Operating time and hospital stay</td><td>Shorter</td><td>Usually longer; one UK matched study reported nearly double the length of stay</td></tr>
+          <tr><td>Pre-operative tests</td><td>Routine work-up</td><td>Detailed investigation of the cause, including infection screening</td></tr>
+          <tr><td>Recovery</td><td>Typically faster</td><td>Usually slower and more demanding</td></tr>
+          <tr><td>Outcome predictability</td><td>Generally high</td><td>Improvement is common but, on average, less than after primary surgery</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Common Reasons for Revision Knee Replacement</h2>
+      <p>Studies from registries and large hospitals consistently list infection, aseptic loosening and instability among the most common reasons for revision knee replacement, with the order varying by country and by how long after the first surgery the problem appears. Infection is a leading cause of early failure, while loosening and wear become more important later.</p>
+      <h3>Knee replacement implant loosening and wear</h3>
+      <p>An implant must stay firmly fixed to bone. Over years, the bond can fail, a process called aseptic loosening (loosening without infection). Wear of the plastic insert can release tiny particles that trigger bone loss around the implant (osteolysis), which can loosen components further. Younger, more active patients have a higher lifetime chance of loosening simply because the implant must last longer. Modern bearing and implant choices are compared in our guide to the <a href="/blog/types-of-total-knee-replacement">types of total knee replacement</a>.</p>
+      <h3>Infection after knee replacement</h3>
+      <p>Infection after knee replacement, called periprosthetic joint infection (PJI), can occur soon after surgery or years later, for example when bacteria spread through the bloodstream from an infection elsewhere. Bacteria form a protective film on the implant surface that antibiotics alone usually cannot clear, so surgery is usually needed.</p>
+      <h3>Instability</h3>
+      <p>If the ligaments are damaged or the soft-tissue balance is not right, the knee may feel loose, give way, or swell repeatedly. Instability can occur when the knee is straight, bent, or in mid-range.</p>
+      <h3>Stiffness</h3>
+      <p>Some knees develop excessive scar tissue (arthrofibrosis) or have implant positioning that limits movement, making stairs, sitting and walking difficult.</p>
+      <h3>Periprosthetic fracture</h3>
+      <p>A fracture of the bone around the implant, usually from a fall, may need fixation or revision, particularly if the implant has loosened.</p>
+      <h3>Persistent pain</h3>
+      <p>Ongoing pain without a clear cause is difficult. Revising a knee without an identified mechanical or infective cause is less likely to help, so careful investigation is essential.</p>
+
+      <h2>Failed Knee Replacement Symptoms</h2>
+      <p>Possible failed knee replacement symptoms include:</p>
+      <ul>
+        <li>Pain that returns or worsens after a period of good function</li>
+        <li>Swelling that keeps coming back</li>
+        <li>Warmth, redness, fever or wound drainage</li>
+        <li>The knee feeling loose, unstable or giving way</li>
+        <li>Increasing stiffness or reduced bending</li>
+        <li>New clicking, grinding or a change in leg alignment</li>
+        <li>Difficulty walking or climbing stairs that was previously manageable</li>
+      </ul>
+      <h3>Reasons for Revision Surgery and Their Associated Symptoms</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Reason for revision</th>
+            <th>Typical symptoms</th>
+            <th>Key investigations</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Aseptic loosening</td><td>Pain on standing and walking, start-up pain, gradual worsening</td><td>Serial X-rays, sometimes CT or bone scan</td></tr>
+          <tr><td>Infection (PJI)</td><td>Persistent pain, swelling, warmth, wound drainage, fever; sometimes only pain</td><td>ESR and CRP blood tests, joint aspiration with cell count and culture, synovial markers</td></tr>
+          <tr><td>Instability</td><td>Giving way, recurrent swelling, difficulty on stairs</td><td>Clinical examination, stress X-rays</td></tr>
+          <tr><td>Stiffness</td><td>Limited bending or straightening, difficulty sitting</td><td>Examination, X-rays or CT for implant position</td></tr>
+          <tr><td>Polyethylene wear and osteolysis</td><td>Late pain, swelling, grinding</td><td>X-rays, CT to assess bone loss</td></tr>
+          <tr><td>Periprosthetic fracture</td><td>Sudden pain and inability to walk after a fall</td><td>X-rays, CT</td></tr>
+        </tbody>
+      </table>
+
+      <h2>When Is Revision Surgery Recommended?</h2>
+      <p>Revision is usually considered when there is a clear, correctable cause, such as a loose or infected implant, significant instability, or a fracture affecting implant stability, and when symptoms significantly affect daily life. Your general health, bone quality and personal goals are weighed against the risks.</p>
+      <h3>When non-surgical management may be considered</h3>
+      <p>Not every problem needs revision. Depending on the cause, options may include:</p>
+      <ul>
+        <li>Physiotherapy and quadriceps strengthening for mild instability or weakness</li>
+        <li>Bracing in selected cases</li>
+        <li>Manipulation under anaesthesia for early stiffness, in some patients</li>
+        <li>Pain management and monitoring when symptoms are mild and the implant is stable</li>
+        <li>Long-term antibiotic suppression in selected patients who are too unwell for major surgery</li>
+      </ul>
+
+      <h2>How Is a Failed Knee Replacement Diagnosed?</h2>
+      <ol>
+        <li><strong>Detailed history and examination:</strong> timing of symptoms, wound problems after the first surgery, recent infections and stability testing.</li>
+        <li><strong>X-rays:</strong> compared with earlier films to look for loosening, wear, implant movement or fracture.</li>
+        <li><strong>Blood tests:</strong> ESR (erythrocyte sedimentation rate) and CRP (C-reactive protein) as first-line infection screening.</li>
+        <li><strong>Joint aspiration:</strong> fluid is drawn from the knee with a needle and tested for white cell count, culture and, in some centres, markers such as alpha-defensin.</li>
+        <li><strong>Further imaging when needed:</strong> CT scans to assess implant position and bone loss, or nuclear scans in selected cases.</li>
+      </ol>
+      <p>Surgeons compare current and old X-rays, use CT to measure defects, and plan for bone loss before surgery. The final assessment is made during the operation, once the old implant is removed.</p>
+
+      <h2>Types of Revision Knee Replacement Implants</h2>
+      <p>Revision knee replacement implants are designed to deal with bone loss and weak ligaments:</p>
+      <ul>
+        <li><strong>Stemmed components</strong> extend into the bone canal for extra fixation</li>
+        <li><strong>Metal augments</strong> (blocks or wedges) fill defects under the implant</li>
+        <li><strong>Cones and sleeves</strong> made of porous metal fill larger cavities and allow bone to grow into them</li>
+        <li><strong>Constrained condylar implants</strong> give extra stability when ligaments are weak</li>
+        <li><strong>Rotating hinge implants</strong> link the femoral and tibial parts for severe instability or bone loss</li>
+      </ul>
+
+      <h2>How the Revision Knee Replacement Procedure Is Performed</h2>
+      <ol>
+        <li>Anaesthesia, usually spinal or general, often with a nerve block for pain relief.</li>
+        <li>The knee is opened, often through the old scar, and scar tissue is released carefully.</li>
+        <li>Tissue samples are taken for culture to check for infection.</li>
+        <li>Old components and cement are removed while preserving as much bone as possible.</li>
+        <li>Bone defects are managed with augments, cones, sleeves or bone graft.</li>
+        <li>Trial components are tested for stability and movement, then final implants are fixed.</li>
+        <li>The wound is closed and a drain may be used.</li>
+      </ol>
+      <h3>Revision for infection: one-stage or two-stage</h3>
+      <p>In a one-stage revision, the infected implant is removed, the knee is thoroughly cleaned, and a new implant is placed in the same operation. In a two-stage revision, the implant is removed, an antibiotic-loaded cement spacer is placed, and antibiotics are given for several weeks. A new implant is inserted in a second operation once infection markers have improved. The choice depends on the bacteria, how long infection has been present, soft-tissue condition and patient health.</p>
+      <h3>Anaesthesia and hospital stay</h3>
+      <p>Because surgery is longer, a thorough pre-operative check of the heart, lungs, kidneys, blood sugar and blood count is usually needed. Hospital stay is generally longer than after primary surgery and depends on the procedure and your recovery.</p>
+
+      <h2>Revision Knee Replacement Complications</h2>
+      <p>Revision knee replacement complications are generally more frequent than after primary surgery. Possible risks include:</p>
+      <ul>
+        <li>Infection or recurrence of infection</li>
+        <li>Blood loss and need for transfusion</li>
+        <li>Blood clots in the leg or lungs</li>
+        <li>Wound healing problems</li>
+        <li>Stiffness or persistent pain</li>
+        <li>Instability or dislocation of a component</li>
+        <li>Fracture during or after surgery</li>
+        <li>Nerve or blood vessel injury</li>
+        <li>Need for further surgery</li>
+      </ul>
+      <p>Large database studies report higher rates of transfusion, kidney injury and blood clots after revision than after primary knee replacement.</p>
+
+      <h2>Revision Knee Replacement Recovery Time</h2>
+      <p>Revision knee replacement recovery time is usually longer than after a first knee replacement. Most patients start walking with a walker within a day or two, unless bone grafting, fracture or a spacer requires weight to be limited. Improvements continue over many months, and full recovery often takes up to a year.</p>
+      <h3>Physiotherapy and rehabilitation</h3>
+      <p>Rehabilitation focuses on safe walking, knee bending and straightening, quadriceps strength and balance. It is often slower and more cautious than after primary surgery, especially when bone graft, cones or a hinge were used. Home preparation in India, such as a western toilet or commode, a firm chair with arms, and help with stairs, makes the early weeks safer.</p>
+      <h3>Expected mobility and realistic outcomes</h3>
+      <p>Many patients have meaningful pain relief and better walking after revision. However, on average, function and satisfaction are lower than after a first knee replacement, and results vary with the reason for revision. Revision for infection, in particular, tends to have less predictable outcomes. Your surgeon should discuss realistic goals with you.</p>
+      <h3>Factors influencing recovery and implant survival</h3>
+      <ul>
+        <li>The reason for revision, with infection carrying a higher risk of further surgery</li>
+        <li>The amount of bone loss and soft-tissue damage</li>
+        <li>Age, weight, diabetes control, smoking and overall health</li>
+        <li>Commitment to physiotherapy</li>
+        <li>Surgical experience and implant choice</li>
+      </ul>
+
+      <h2>When to Seek a Specialist Opinion</h2>
+      <p>See an orthopaedic specialist if a replaced knee develops new or worsening pain, recurrent swelling, instability or reduced movement. Seek urgent care for fever, spreading redness, wound discharge or sudden inability to walk. Do not start antibiotics before seeing your surgeon if infection is suspected, as this can hide the bacteria in tests. For cost planning around knee surgery, see our <a href="/knee-replacement-cost-bangalore">knee replacement cost in Bangalore</a> guide.</p>
+
+      <h2>Conclusion</h2>
+      <p>Revision knee replacement surgery can help when a knee replacement has failed because of infection, loosening, instability, stiffness, wear or fracture. Because it is more complex than the first operation, accurate diagnosis, careful planning and specialist experience matter greatly, and recovery is usually longer. The right decision depends on your specific cause and health.</p>
+      <p>If your knee replacement is causing problems, explore our <a href="/services/knee-replacement">knee replacement service</a> or <a href="/contact">book a specialist opinion with Dr. Nitin N Sunku</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Is revision knee surgery more painful than the first knee replacement?</strong><br/>Revision surgery is often associated with more early discomfort than primary surgery because it is longer and involves scar tissue and implant removal. Modern pain control, including nerve blocks and scheduled medicines, helps manage this. Pain levels vary widely between patients and depend on the reason for revision and the procedure performed.</p>
+      <p><strong>How long does a revision knee replacement last?</strong><br/>There is no fixed lifespan for a revision implant. Survival depends on the reason for revision, bone quality, implant type, activity level and general health. Revisions done for infection have a higher risk of further surgery than those done for wear or loosening. Your surgeon can discuss expected durability for your situation.</p>
+      <p><strong>Can a knee replacement be revised more than once?</strong><br/>Yes, a knee replacement can be revised more than once, but each operation is usually more complex because of further bone loss and scar tissue. Specialised implants such as hinged or modular systems are often needed in repeat revisions. Careful diagnosis before each revision helps reduce the chance of another failure.</p>
+      <p><strong>Should I take antibiotics if my replaced knee is red and swollen?</strong><br/>Do not start antibiotics on your own. See your orthopaedic surgeon promptly, because antibiotics taken before joint aspiration can make bacteria harder to detect and lead to an incorrect diagnosis. If you have high fever, feel very unwell or the redness is spreading quickly, go to an emergency department immediately.</p>
+      <p><strong>Is age a barrier to revision knee replacement?</strong><br/>Age alone is not usually a barrier. Overall health, heart and lung function, bone quality, blood sugar control and your goals matter more. Older patients are carefully assessed before surgery to weigh the expected benefit against the risks. In some frail patients, non-surgical or limited procedures may be considered.</p>
+      <p><strong>Does insurance in India cover revision knee replacement?</strong><br/>Many health insurance policies in India cover medically necessary revision knee replacement, but coverage limits, implant sub-limits and pre-authorisation rules vary. Ask your insurer and the hospital's insurance desk for a written estimate, including implant type, before surgery. Two-stage revisions may need two separate approvals.</p>
+      <p><strong>How soon can I walk after revision knee replacement?</strong><br/>Many patients stand and walk with a walker within one or two days of surgery. If bone grafting, a fracture fixation or an antibiotic spacer was used, your surgeon may limit how much weight you put on the leg for several weeks. Your physiotherapist will progress walking according to your surgeon's plan.</p>
+
+      <p><em>This article is for general educational purposes and does not replace an in-person orthopaedic evaluation. References: Revision Total Knee Replacement (AAOS OrthoInfo); Stirling P, et al., "Revision total knee replacement versus primary total knee replacement: a matched cohort study," Bone &amp; Joint Open, 2020.</em></p>
+    `,
+  },
+  {
+    slug: "bone-fracture-and-dislocation",
+    title: "Bone Fracture and Dislocation: Causes, Symptoms, Treatment and Recovery",
+    excerpt: "A fall on the stairs, a two-wheeler skid, a tackle on the football ground: within seconds, there is severe pain, swelling and a limb that does not look or move right. Is it broken, or has the joint come out of place? A bone fracture and dislocation are different injuries. A fracture is a break in a bone; a dislocation is when the bones forming a joint are forced out of their normal position.",
+    date: "Dec 07, 2026",
+    category: "Bone Fracture",
+    image: "https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=1200&h=630&fit=crop&q=80&auto=format",
+    content: `
+      <p>A fall on the stairs, a two-wheeler skid, a tackle on the football ground: within seconds, there is severe pain, swelling and a limb that does not look or move right. Is it broken, or has the joint come out of place? A bone fracture and dislocation are different injuries. A fracture is a break in a bone; a dislocation is when the bones forming a joint are forced out of their normal position. Both need prompt medical assessment, and neither should be manipulated at home.</p>
+      <p>This guide explains the differences, causes, warning signs, first aid, treatment options, healing time and recovery, and when emergency care is essential.</p>
+
+      <h2>What Is a Bone Fracture?</h2>
+      <p>A bone fracture is any break in a bone, from a thin hairline crack to a bone shattered into several pieces. "Fracture" and "broken bone" mean the same thing. Fractures happen when the force on a bone is greater than the bone can withstand, or when repeated stress or weak bone lowers that threshold.</p>
+
+      <h2>What Is a Joint Dislocation?</h2>
+      <p>A joint dislocation is an injury in which the bone ends that meet at a joint are pushed out of their normal alignment. In adults, the shoulder is the most commonly dislocated joint; in young children, the elbow is a common site. Fingers, kneecap, hip and ankle can also dislocate. A partial dislocation, where the joint surfaces still touch, is called a subluxation.</p>
+
+      <h2>What Is the Difference Between a Fracture and a Dislocation?</h2>
+      <p>The difference between fracture and dislocation lies in what is damaged: a fracture affects the bone itself, while a dislocation affects the joint and its supporting ligaments and capsule. Symptoms overlap, so an X-ray is usually needed to confirm which injury, or both, is present.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Fracture</th>
+            <th>Dislocation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>What is injured</td><td>The bone</td><td>The joint, with ligament and capsule damage</td></tr>
+          <tr><td>Typical symptoms</td><td>Pain, swelling, bruising, tenderness over the bone, deformity, grinding sensation, inability to bear weight</td><td>Obvious joint deformity, severe pain, inability to move the joint, swelling</td></tr>
+          <tr><td>Movement</td><td>Painful; may still be possible with small fractures</td><td>Usually locked or severely limited</td></tr>
+          <tr><td>Diagnosis</td><td>X-ray; CT for complex or joint fractures; MRI for stress or hidden fractures</td><td>X-ray before and after reduction; CT or MRI for associated fractures or soft-tissue injury</td></tr>
+          <tr><td>First treatment</td><td>Immobilise with a splint; control bleeding; pain relief</td><td>Immobilise as found; urgent reduction by a doctor</td></tr>
+          <tr><td>Definitive treatment</td><td>Cast, splint, brace, or surgical fixation</td><td>Reduction, short immobilisation, rehabilitation; surgery for recurrent instability or associated injuries</td></tr>
+          <tr><td>Typical recovery</td><td>Bone heals significantly in about 6 to 8 weeks for many fractures; longer for large bones</td><td>Often weeks to a few months; ligament healing and rehab determine recovery</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Can a Fracture and Dislocation Occur Together?</h2>
+      <p>Yes. A fracture-dislocation happens when a joint dislocates and one of its bones also breaks, for example an ankle fracture-dislocation or a hip dislocation with a fracture of the socket. These are serious injuries that often need surgery, because the joint must be put back and the fracture fixed to keep the joint stable.</p>
+
+      <h2>What Causes a Bone Fracture and Dislocation?</h2>
+      <ul>
+        <li>Road traffic accidents, including two-wheeler and pedestrian injuries</li>
+        <li>Falls from height, on stairs, or in wet bathrooms</li>
+        <li>Sports injuries in contact or high-speed sports such as football, kabaddi, cricket and basketball</li>
+        <li>Direct blows and workplace injuries</li>
+        <li>Repetitive stress, such as long-distance running or military training, causing <a href="/blog/stress-fracture-treatment-symptoms-causes-recovery">stress fractures</a></li>
+        <li>Weak bones due to osteoporosis, which makes fractures from minor falls more likely in older adults</li>
+      </ul>
+      <p>Risk factors include older age, osteoporosis, low vitamin D, previous fractures, poor balance, certain medicines such as long-term steroids, smoking, and loose ligaments in people with a previous dislocation.</p>
+
+      <h2>Types of Fractures</h2>
+      <ul>
+        <li><strong>Closed fracture:</strong> the skin is intact.</li>
+        <li><strong>Open (compound) fracture:</strong> the bone breaks through the skin or there is a wound over the fracture. This carries a high infection risk and is an emergency.</li>
+        <li><strong>Non-displaced fracture:</strong> the bone cracks but stays aligned.</li>
+        <li><strong>Displaced fracture:</strong> the broken ends move out of line and often need realignment.</li>
+        <li><strong>Comminuted fracture:</strong> the bone breaks into three or more pieces, often after high-energy injury.</li>
+        <li><strong>Stress fracture:</strong> a small crack from repeated loading, common in the foot, shin and hip.</li>
+      </ul>
+
+      <h2>Common Types of Joint Dislocations</h2>
+      <ul>
+        <li><strong>Shoulder:</strong> most common in adults, often after a fall or sports injury</li>
+        <li><strong>Elbow:</strong> common in children and after falls on an outstretched hand</li>
+        <li><strong>Finger and thumb:</strong> from being forcibly bent the wrong way</li>
+        <li><strong>Kneecap (patella):</strong> often with a twisting injury</li>
+        <li><strong>Hip:</strong> usually from high-energy trauma such as a car accident, and an emergency</li>
+        <li><strong>Ankle:</strong> frequently combined with a fracture</li>
+      </ul>
+
+      <h2>Fracture and Dislocation Symptoms and Warning Signs</h2>
+      <p>Common fracture and dislocation symptoms include:</p>
+      <ul>
+        <li>Sudden, severe pain at the injury site</li>
+        <li>Swelling and bruising</li>
+        <li>Visible deformity or a limb at an unusual angle</li>
+        <li>Inability to move the joint or bear weight</li>
+        <li>A snap or pop at the time of injury</li>
+        <li>Numbness or tingling beyond the injury</li>
+      </ul>
+      <p>Small hairline fractures may cause surprisingly little pain, so persistent pain after an injury should still be checked.</p>
+
+      <h2>How Are Fractures and Dislocations Diagnosed?</h2>
+      <ol>
+        <li><strong>Clinical examination:</strong> checking deformity, tenderness, wounds, and nerve and blood supply beyond the injury.</li>
+        <li><strong>X-rays:</strong> the first test for most suspected fractures and dislocations, usually in two views.</li>
+        <li><strong>CT scan:</strong> for complex fractures, joint surface fractures and planning surgery.</li>
+        <li><strong>MRI:</strong> for stress fractures, hidden fractures and ligament, cartilage or tendon damage.</li>
+      </ol>
+
+      <h2>Emergency First Aid: What to Do and What to Avoid</h2>
+      <p><strong>What to do:</strong></p>
+      <ol>
+        <li>Call 112 for an ambulance (108 in many states) if the injury is severe or you cannot reach hospital safely.</li>
+        <li>Stop any bleeding by pressing a clean cloth over the wound.</li>
+        <li>Keep the injured part still in the position it was found; support it with cushions, clothing or a padded splint if you are trained.</li>
+        <li>Apply a cold pack wrapped in cloth to reduce swelling.</li>
+        <li>Remove rings, bangles and tight items near the injury before swelling increases.</li>
+        <li>Avoid eating or drinking, as an anaesthetic may be needed.</li>
+      </ol>
+      <p><strong>What to avoid:</strong></p>
+      <ul>
+        <li>Do not try to straighten a broken bone or push back a bone that is sticking out.</li>
+        <li>Do not attempt to put a dislocated joint back, even if it has happened before.</li>
+        <li>Do not massage the injury or seek traditional bone-setting, which can worsen displacement and damage blood vessels.</li>
+        <li>Do not move a person with a suspected neck, back or head injury unless they are in immediate danger.</li>
+      </ul>
+      <p>Forcing a dislocated joint or broken bone back can damage the joint, muscles, ligaments, nerves and blood vessels around it.</p>
+
+      <h2>When Is Immediate Emergency Care Necessary?</h2>
+      <p>Seek emergency treatment for dislocation or fracture immediately if there is:</p>
+      <ul>
+        <li>Bone visible through the skin, or a wound over the injury</li>
+        <li>Heavy bleeding</li>
+        <li>A limb that is cold, pale, blue or numb below the injury</li>
+        <li>Severe deformity</li>
+        <li>Suspected hip, pelvis, thigh, spine or neck injury</li>
+        <li>Major trauma such as a road accident or fall from height</li>
+        <li>Rapidly increasing pain and tight swelling after a cast or injury, which may signal compartment syndrome</li>
+      </ul>
+
+      <h2>Fracture Treatment Options</h2>
+      <p>Orthopaedic fracture management aims to align the bone and hold it steady while it heals.</p>
+      <h3>Non-surgical treatment</h3>
+      <ul>
+        <li><strong>Casting:</strong> plaster or fibreglass casts hold aligned fractures in place.</li>
+        <li><strong>Splints and braces:</strong> used when swelling is still settling or for stable fractures.</li>
+        <li><strong>Closed reduction:</strong> the doctor realigns a displaced fracture under anaesthesia or sedation, then applies a cast.</li>
+      </ul>
+      <h3>Surgical treatment</h3>
+      <p>Surgery may be needed when:</p>
+      <ul>
+        <li>The fracture is open or badly displaced</li>
+        <li>The joint surface is involved</li>
+        <li>The fracture is unstable and cannot be held in a cast</li>
+        <li>There are multiple injuries</li>
+        <li>Certain fractures, such as most hip fractures in older adults, heal poorly without fixation</li>
+      </ul>
+      <p>Common surgical options include open reduction and internal fixation (ORIF) with plates, screws or rods, external fixation with a frame outside the skin, and joint replacement for some hip and shoulder fractures. Our <a href="/fracture-treatment-attibele">fracture and trauma care in Attibele</a> covers how these injuries are assessed and managed.</p>
+
+      <h2>Joint Dislocation Treatment</h2>
+      <ol>
+        <li><strong>Reduction:</strong> a doctor gently returns the bones to the correct position, usually with pain relief or sedation. A hip dislocation is an emergency and is ideally reduced within hours, because delay increases the risk of damage to the blood supply of the femoral head (avascular necrosis).</li>
+        <li><strong>Post-reduction X-ray</strong> to confirm alignment and check for fractures.</li>
+        <li><strong>Immobilisation</strong> in a sling, splint or brace for a short period.</li>
+        <li><strong>Rehabilitation</strong> to restore movement, strength and stability.</li>
+        <li><strong>Surgery</strong> in selected cases, such as recurrent shoulder dislocation, fracture-dislocations, or reductions that cannot be achieved without surgery.</li>
+      </ol>
+
+      <h2>Bone Healing Stages and Factors Affecting Recovery</h2>
+      <p>Bone heals in overlapping stages:</p>
+      <ol>
+        <li><strong>Inflammation:</strong> bleeding forms a clot around the break in the first days.</li>
+        <li><strong>Soft callus:</strong> fibrous tissue and cartilage bridge the gap over the following weeks.</li>
+        <li><strong>Hard callus:</strong> new bone replaces the soft callus and becomes visible on X-ray several weeks after injury.</li>
+        <li><strong>Remodelling:</strong> the bone gradually reshapes and strengthens over months.</li>
+      </ol>
+      <p>Factors that slow healing include smoking, diabetes, poor nutrition, low calcium or vitamin D, older age, infection, some medicines such as corticosteroids, and moving or loading the fracture too early.</p>
+
+      <h2>Fracture Healing Time and Typical Recovery Timelines</h2>
+      <p>Many bones heal to a significant degree in about 6 to 8 weeks, and children usually heal faster than adults. Larger bones like the thigh bone and shin bone, and fractures with complications, often take longer. Bone fracture recovery, meaning return of full strength and movement, frequently takes several months. After a dislocation, recovery depends on ligament healing; shoulder dislocations commonly need weeks of protection followed by rehabilitation before sport.</p>
+
+      <h2>Physiotherapy and Regaining Joint Movement</h2>
+      <p>Fracture rehabilitation exercises start once your doctor confirms it is safe. Physiotherapy restores joint movement after immobilisation, rebuilds muscle strength, improves balance, and reduces the risk of falls and stiffness. Early movement of nearby joints, like wriggling the fingers in an arm cast, is often encouraged from the start.</p>
+
+      <h2>Possible Complications</h2>
+      <ul>
+        <li>Infection, especially after open fractures or surgery</li>
+        <li>Nerve damage, causing numbness or weakness</li>
+        <li>Blood vessel injury, reducing circulation to the limb</li>
+        <li>Stiffness and reduced joint movement</li>
+        <li>Malunion (healing in a poor position) or nonunion (failure to heal)</li>
+        <li>Avascular necrosis after some hip and other joint injuries</li>
+        <li>Recurrent dislocation and post-traumatic arthritis</li>
+      </ul>
+
+      <h2>When to See an Orthopaedic Specialist</h2>
+      <p>Even without emergency signs, see an orthopaedic specialist if pain, swelling or difficulty using a limb persists after an injury, if you are an older adult who has fallen, or if a joint has dislocated more than once. Children's injuries should always be checked, as growth plate fractures can be missed. If you are unsure whether your symptoms need specialist review, our guide on <a href="/blog/when-to-see-orthopedic-surgeon-for-joint-pain">when to see an orthopedic surgeon for joint pain</a> lists the red flags.</p>
+
+      <h2>Conclusion</h2>
+      <p>A bone fracture and dislocation may look similar, but they affect different structures and need specific treatment. Keep the injury still, avoid any attempt to realign it, seek emergency care for red-flag signs, and follow a structured recovery plan with physiotherapy. Healing time varies with the bone, the injury and your general health.</p>
+      <p>If you or a family member has had a fracture or joint injury, explore our <a href="/services/bone-fracture">bone fracture service</a> or <a href="/contact">book an assessment with Dr. Nitin N Sunku</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Can a dislocated joint go back in on its own?</strong><br/>Sometimes a joint slips back into place by itself, which is called spontaneous reduction. Even then, ligaments, cartilage or bone may have been damaged, so an X-ray and examination are still needed. Do not try to push it back yourself, and keep the joint supported until a doctor sees it.</p>
+      <p><strong>Is it a fracture or a sprain?</strong><br/>A sprain is a ligament injury, while a fracture is a broken bone. Both cause pain and swelling, but deformity, inability to bear weight, pain directly over the bone, or a grinding feeling make a fracture more likely. Only an X-ray can confirm the difference, so get significant injuries checked.</p>
+      <p><strong>Do all fractures need surgery?</strong><br/>No. Many fractures heal well with a cast, splint or brace, especially if the bone is aligned and stable. Surgery is usually considered for open, badly displaced, unstable or joint-surface fractures, and for certain fractures such as most hip fractures in older adults. Your orthopaedic surgeon will recommend the best option.</p>
+      <p><strong>How long should I wear a cast for a broken bone?</strong><br/>Cast duration depends on the bone, the type of fracture and your age. Many adult fractures are immobilised for about four to eight weeks, while children often need less time. Your doctor uses follow-up X-rays and examination to decide when the cast can come off and whether a brace is needed.</p>
+      <p><strong>What foods help a broken bone heal?</strong><br/>A balanced diet with enough protein, calcium and vitamin D supports bone healing. Good sources include dairy products, eggs, pulses, nuts, leafy vegetables and fish where appropriate. Avoid smoking and limit alcohol, as both slow healing. Ask your doctor before taking supplements, especially if you have other medical conditions.</p>
+      <p><strong>Is it safe to visit a traditional bone-setter for a dislocation?</strong><br/>It is not recommended. Manipulating an injury without an X-ray can miss fractures, worsen displacement and damage nerves or blood vessels. Tight bandaging can also cut off circulation. A qualified doctor can confirm the injury, perform reduction safely with pain relief, and check the result with an X-ray.</p>
+      <p><strong>Will my joint dislocate again?</strong><br/>Some joints have a higher risk of repeat dislocation, particularly the shoulder in young, active people. Following the immobilisation and rehabilitation plan reduces risk by restoring muscle strength and control. If dislocations recur, your orthopaedic surgeon may discuss stabilisation surgery.</p>
+
+      <p><em>This article is for general educational purposes and does not replace an in-person orthopaedic evaluation. References: Fractures (broken bones): First aid and Dislocation: First aid (Mayo Clinic); Fractures (Broken Bones) (AAOS OrthoInfo).</em></p>
+    `,
+  },
+  {
     slug: "acl-degeneration",
     title: "ACL Degeneration: Causes, Symptoms & Treatment (Complete Guide)",
     excerpt: "ACL degeneration is the gradual breakdown of the anterior cruciate ligament's fibres over time — caused by ageing, repeated stress, osteoarthritis, an old injury, or a build-up of jelly-like (mucoid) material inside the ligament, rather than one sudden tear. It typically causes a deep, dull knee ache, pain at the end of bending or straightening, stiffness and, in some people, a feeling that the knee is loose.",

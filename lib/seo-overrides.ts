@@ -22,6 +22,27 @@ export interface SeoOverride {
 }
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+    // --- Dec 7, 2026 knowledge batch ---
+    "what-not-to-do-after-acl-surgery": {
+        title: "What Not to Do After ACL Surgery: Key Restrictions & Tips",
+        description:
+            "What not to do after ACL surgery: key restrictions, mistakes to avoid and when you can walk, drive, run and play again. Book an ACL review with our team.",
+    },
+    "meniscus-tear-physical-therapy-protocol": {
+        title: "Meniscus Tear Physical Therapy Protocol: Phase Guide",
+        description:
+            "A meniscus tear physical therapy protocol for non-surgical care, repair and meniscectomy, with phases and timelines. Book a knee assessment with us.",
+    },
+    "revision-knee-replacement-surgery": {
+        title: "Revision Knee Replacement Surgery: Causes, Steps, Recovery",
+        description:
+            "Revision knee replacement surgery explained: signs of a failed knee replacement, tests, implants, risks and recovery. Book a specialist opinion today.",
+    },
+    "bone-fracture-and-dislocation": {
+        title: "Bone Fracture and Dislocation: Symptoms, Care & Recovery",
+        description:
+            "Bone fracture and dislocation explained: key differences, warning signs, first aid, treatment and healing time. Get an orthopaedic assessment quickly.",
+    },
     // --- Nov 11, 2026 knowledge batch ---
     "acl-degeneration": {
         title: "ACL Degeneration: Causes, Symptoms & Treatment Guide",
