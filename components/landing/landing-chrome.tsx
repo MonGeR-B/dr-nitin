@@ -48,7 +48,11 @@ export function LandingNav({ clinic }: { clinic: Clinic }) {
     return (
         <nav className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
             <div className="container mx-auto px-4 flex items-center justify-between py-3">
-                <div className="flex items-center gap-2 min-w-0">
+                <Link
+                    href="/"
+                    aria-label="Dr. Nitin N Sunku — Home"
+                    className="flex items-center gap-2 min-w-0 rounded-md transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+                >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                         src="https://ik.imagekit.io/vlries1el/dr%20nitin/dr-nitin-sunku-logo.svg"
@@ -63,7 +67,7 @@ export function LandingNav({ clinic }: { clinic: Clinic }) {
                             Orthopedic Specialist
                         </p>
                     </div>
-                </div>
+                </Link>
                 <div className="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700">
                     <a href="#services" className="hover:text-blue-700 transition">
                         Services
@@ -668,6 +672,12 @@ export function LandingFooter({
                 <p className="text-xs text-gray-500 max-w-2xl mx-auto leading-relaxed">
                     Disclaimer: Information on this page is for general awareness and does
                     not replace medical advice. Please consult a qualified doctor.
+                </p>
+                <p className="mt-3 text-[11px] text-gray-500">
+                    Website by{" "}
+                    <a href="https://www.monkmantra.com" target="_blank" rel="noopener" className="text-gray-500 hover:text-gray-400 transition-colors">
+                        Monk Mantra
+                    </a>
                 </p>
             </div>
         </footer>

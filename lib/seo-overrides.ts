@@ -22,6 +22,60 @@ export interface SeoOverride {
 }
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+    // --- Dec 7, 2026 knowledge batch ---
+    "what-not-to-do-after-acl-surgery": {
+        title: "What Not to Do After ACL Surgery: Key Restrictions & Tips",
+        description:
+            "What not to do after ACL surgery: key restrictions, mistakes to avoid and when you can walk, drive, run and play again. Book an ACL review with our team.",
+    },
+    "meniscus-tear-physical-therapy-protocol": {
+        title: "Meniscus Tear Physical Therapy Protocol: Phase Guide",
+        description:
+            "A meniscus tear physical therapy protocol for non-surgical care, repair and meniscectomy, with phases and timelines. Book a knee assessment with us.",
+    },
+    "revision-knee-replacement-surgery": {
+        title: "Revision Knee Replacement Surgery: Causes, Steps, Recovery",
+        description:
+            "Revision knee replacement surgery explained: signs of a failed knee replacement, tests, implants, risks and recovery. Book a specialist opinion today.",
+    },
+    "bone-fracture-and-dislocation": {
+        title: "Bone Fracture and Dislocation: Symptoms, Care & Recovery",
+        description:
+            "Bone fracture and dislocation explained: key differences, warning signs, first aid, treatment and healing time. Get an orthopaedic assessment quickly.",
+    },
+    // --- Nov 11, 2026 knowledge batch ---
+    "acl-degeneration": {
+        title: "ACL Degeneration: Causes, Symptoms & Treatment Guide",
+        description:
+            "ACL degeneration explained by an orthopedic surgeon: causes, symptoms, MRI signs, non-surgical and surgical treatment, and recovery. Book in Bengaluru.",
+    },
+    "posterior-horn-lateral-meniscus-tear": {
+        title: "Posterior Horn Lateral Meniscus Tear: Symptoms, MRI & Treatment",
+        description:
+            "Posterior horn lateral meniscus tear explained — symptoms, MRI findings, repair vs trimming, recovery timeline and the frequent link with ACL injury. By Dr. Nitin N Sunku.",
+    },
+    // --- Oct 7, 2026 knowledge batch ---
+    "hip-replacement-surgery-risks-and-complications": {
+        title: "Hip Replacement Surgery Risks and Complications Explained",
+        description:
+            "Hip replacement surgery risks and complications explained by an orthopedic surgeon: infection, clots, dislocation, warning signs and how to lower your risk.",
+    },
+    "frozen-shoulder-treatment-without-surgery-in-india": {
+        title: "Frozen Shoulder Treatment Without Surgery in India: Stages & Recovery",
+        description:
+            "How frozen shoulder is treated without surgery in India — the three stages, physiotherapy, steroid injection vs hydrodilatation, recovery timeline and when surgery is needed.",
+    },
+    // --- Sep 24, 2026 knowledge batch ---
+    "basic-science-of-meniscus-tear": {
+        title: "Basic Science of Meniscus Tear: Anatomy, Biomechanics & Healing",
+        description:
+            "Understand the basic science of meniscus tear — anatomy, collagen structure, vascular zones, biomechanics and why healing potential differs by tear type. Expert guide by Dr. Nitin N Sunku.",
+    },
+    "compression-fracture-spine-treatment": {
+        title: "Compression Fracture Spine Treatment: Options, Recovery & When Surgery Helps",
+        description:
+            "A surgeon-led guide to compression fracture spine treatment — causes, red-flag symptoms, brace vs kyphoplasty, recovery timeline, and how to prevent a second fracture.",
+    },
     // --- Aug 12, 2026 knowledge batch ---
     "steroid-injection-vs-prp-for-joint-pain": {
         title: "Steroid Injection vs PRP: Which One, and When",
@@ -501,6 +555,62 @@ export const blogSeoOverrides: Record<string, SeoOverride> = {
         description:
             "Structured lower back pain physiotherapy protocol for India — 4 phases, exercises, timelines, red flags & cost from a Bengaluru orthopedic surgeon.",
     },
+    // --- Sep 20, 2026 local-intent batch (Attibele / Electronic City corridor). ---
+    "two-wheeler-accident-hosur-road-first-hour-fracture-care": {
+        title: "Two-Wheeler Accident on Hosur Road: The First Hour",
+        description:
+            "Roadside do's and don'ts after a bike crash between Electronic City and Attibele, the injuries that hide behind a minor fall, and why the nearest hospital with X-ray and an orthopedic surgeon beats the biggest one in the city.",
+    },
+    "knee-pain-electronic-city-it-professionals": {
+        title: "Knee Pain in Electronic City IT Professionals",
+        description:
+            "Why knee pain on the office stairs starts at the desk, what the pattern means, why an MRI is the wrong first step, and the strengthening that fixes most of it.",
+    },
+    "weekend-cricket-badminton-injuries-electronic-city": {
+        title: "Weekend Cricket & Badminton Injuries: Electronic City Guide",
+        description:
+            "Hamstring, rotator cuff, ankle, Achilles and ACL injuries from the corporate leagues — what each feels like, what to do that weekend, and which need to be seen within the week.",
+    },
+    "how-to-choose-a-knee-replacement-hospital-near-electronic-city-attibele": {
+        title: "Choosing a Knee Replacement Hospital near Electronic City",
+        description:
+            "Six things that actually decide a knee replacement outcome — surgeon, implant, facilities, trips, itemised cost, honesty — and an honest comparison of Attibele versus a corporate chain.",
+    },
+    "industrial-injuries-bommasandra-jigani-attibele-orthopedic-care": {
+        title: "Industrial Injuries: Bommasandra–Jigani–Attibele Belt",
+        description:
+            "Hand, wrist, foot and back injuries from the industrial estates — why hand injuries cannot wait, the first hour on the shop floor, ESI and employer cover, and return to work.",
+    },
+    "local-hospital-vs-city-hospital-orthopedic-care-attibele": {
+        title: "Attibele vs City Hospital: When Local Orthopedic Care Is Right",
+        description:
+            "What a multispeciality hospital in Attibele handles well, what genuinely needs a city centre, where the corporate hospital is worse rather than just farther, and how to check a local surgeon.",
+    },
+    "knee-pain-chandapura-anekal-causes-by-age": {
+        title: "Knee Pain in Chandapura & Anekal: Causes by Age",
+        description:
+            "Why knees hurt at 25, 45 and 65, what the location of the pain tells you, safe home steps, and when to see an orthopedic doctor near Chandapura and Anekal.",
+    },
+    "back-neck-pain-two-wheeler-commute-chandapura-hosur-road": {
+        title: "Back & Neck Pain From Bike Commutes on Hosur Road",
+        description:
+            "Why two-wheeler commuting strains the back and neck, bike and riding fixes that work, a 10-minute routine, and red-flag signs — from an orthopedic surgeon in Attibele.",
+    },
+    "elderly-fall-hip-fracture-signs-surgery-48-hours-attibele": {
+        title: "Elderly Fall & Hip Fracture: Signs, Surgery in 48 Hours",
+        description:
+            "Signs of a hip fracture after a fall, what families should do in the first hour, why early surgery beats bed rest, recovery and fall prevention — near Chandapura & Attibele.",
+    },
+    "joint-pain-after-chikungunya-viral-fever": {
+        title: "Joint Pain After Chikungunya: How Long It Lasts",
+        description:
+            "Why chikungunya leaves joint pain, the usual timeline, safe painkillers, what helps, and when to see an orthopedic doctor or rheumatologist — Chandapura & Attibele.",
+    },
+    "sprain-or-fracture-how-to-tell-when-you-need-an-x-ray": {
+        title: "Sprain or Fracture? How to Tell & When to Get an X-Ray",
+        description:
+            "The bedside rules doctors use (Ottawa ankle, foot and knee rules), the wrist fracture most often missed, first aid that helps, and X-ray care near Chandapura and Attibele.",
+    },
 };
 
 export const serviceSeoOverrides: Record<string, SeoOverride> = {
@@ -538,6 +648,31 @@ export const serviceSeoOverrides: Record<string, SeoOverride> = {
         title: "Bone Fracture Treatment – Dr. Nitin N Sunku",
         description:
             "Expert bone fracture care in Bengaluru. Dr. Sunku treats simple to complex breaks with casting, ORIF, intramedullary nails. Personalized rehab for full recovery.",
+    },
+    "mpfl-patellar-dislocation": {
+        title: "MPFL Surgery & Kneecap Dislocation Treatment in Bangalore",
+        description:
+            "Recurrent kneecap dislocation treated by Dr. Nitin N Sunku, Bengaluru. MPFL reconstruction, patellar instability assessment, recovery timeline and when surgery is needed.",
+    },
+    "pcl-injury": {
+        title: "PCL Injury & Reconstruction in Bangalore | Dr. Nitin",
+        description:
+            "PCL tear treatment in Bengaluru. How PCL injuries differ from ACL tears, when bracing works, when reconstruction is needed, and realistic recovery timelines.",
+    },
+    "mcl-lcl-knee-ligament-injury": {
+        title: "MCL & LCL Knee Ligament Injury Treatment in Bangalore",
+        description:
+            "MCL and LCL tear treatment by Dr. Nitin N Sunku, Bengaluru. Grading, hinged bracing, why outer-side posterolateral corner injuries are urgent, and recovery times.",
+    },
+    "hip-impingement-fai": {
+        title: "Hip Impingement (FAI) & Hip Arthroscopy in Bangalore",
+        description:
+            "Femoroacetabular impingement and labral tear treatment in Bengaluru. Symptoms, why groin pain is misdiagnosed, non-surgical care first, and when hip arthroscopy helps.",
+    },
+    "artificial-ligament-acl-reconstruction": {
+        title: "Artificial Ligament ACL Surgery in Bangalore | Jewel ACL",
+        description:
+            "Tissue-sparing ACL reconstruction with the Jewel ACL artificial ligament in Bengaluru. How it compares with autografts, who is suitable, risks and recovery.",
     },
     "spine-care": {
         title: "Spine Care Treatment in Attibele | Dr. Nitin N Sunku",
